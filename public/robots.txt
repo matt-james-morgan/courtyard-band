@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://courtyard-band.vercel.app/sitemap.xml
+Sitemap: https://www.courtyardtheband.ca/sitemap.xml
