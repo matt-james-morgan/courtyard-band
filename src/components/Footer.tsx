@@ -1,6 +1,7 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import { cn } from "@/lib/utils";
+import CurrentYear from "./CurrentYear";
 
 interface FooterProps {
   className?: string;
@@ -14,7 +15,7 @@ const Footer: React.FC<FooterProps> = ({ className }) => {
           Courtyard
         </Link>
         <p className="text-xs text-foreground/30 font-light">
-          &copy; {new Date().getFullYear()} Courtyard. Guelph, Ontario.
+          &copy; <CurrentYear /> Courtyard. Guelph, Ontario.
         </p>
         <a
           href="mailto:courtyardtheband@gmail.com"
